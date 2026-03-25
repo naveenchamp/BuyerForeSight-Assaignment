@@ -6,6 +6,7 @@ A professional React dashboard application for exploring buyer profiles with fil
 
 - Primary: https://fir-trail-29175.web.app
 - Alternate: https://fir-trail-29175.firebaseapp.com
+- https://drive.google.com/file/d/16ZVtWHDGy8YEtE1tc0KFZNMXmYN8qO5g/view?usp=sharing
 - <img width="1920" height="4182" alt="Image" src="https://github.com/user-attachments/assets/61615a45-73b8-4c22-b9a0-192861111367" />
 
 ## Tech Stack
